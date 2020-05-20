@@ -1,0 +1,45 @@
+V0.1.2
+Main content
+    Reworked the chores to make use of less chores
+
+Other content
+    Reduced animation time from passage to passage
+    Moved to the right the images for the rooms
+    Changed the max time to do chores from 6pm to 10pm
+
+Bug fixes:
+    Added the changelog from V0.1.1
+    Mrs Sono unlearned how to teleport
+
+V0.1.1
+Main content:
+    Moved the first minigame to be on the first week
+    Made the player start mid-week
+
+Other content:
+    Made more explicit how many chores need to be done weekly
+    You now skip the time between 18:00 and 22:00 where there is nothing to do
+
+Bug fixes:
+    Saves were not working
+    At the end of the week, the player wasn't autoevaluated
+    some NPC in the first event were not well generated
+    Fixed typo
+
+V0.1.0
+
+Main content:
+    Intro stort
+    Linear story that leads to your current circumstance. 
+    Start of the housekeeper role
+    First end of week assessment
+    First mini game: 
+
+Other content:
+    Some minor NPC encounters
+    Basic inventory
+    Most likely some bugs for your entertainment
+
+Bug fixes:
+    None, it's the first release (but probably a lot of bugs)
+
