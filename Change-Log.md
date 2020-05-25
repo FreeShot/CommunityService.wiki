@@ -2,6 +2,7 @@ V0.1.4
 Main content:
 
 Other content:
+
 Changed room layout so both the Upper and Lower Halls are linked to make it easier/faster to get around.
 
 Bug fixes:
